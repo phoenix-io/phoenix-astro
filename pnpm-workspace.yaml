@@ -1,2 +1,12 @@
 packages:
   - 'packages/*'
+
+# Write exact versions to package.json instead of ^ / ~ ranges.
+saveExact: true
+
+# Refuse to install when the active Node/pnpm falls outside package.json "engines".
+engineStrict: true
+
+allowBuilds:
+  '@swc/core': true
+  nx: true
